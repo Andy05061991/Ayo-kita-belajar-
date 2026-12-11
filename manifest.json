@@ -1,0 +1,17 @@
+{
+  "name": "Ayo Belajar",
+  "short_name": "Ayo Belajar",
+  "description": "Belajar membaca, berhitung, dan bahasa Inggris untuk anak.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#D9F0FF",
+  "theme_color": "#D9F0FF",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
